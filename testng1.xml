@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite   parallel="methods" name="All Test Suite">
+    <test  name="test1">
+        <classes>
+            <class name="seTESTNG.S15_TestNG1"/>
+            <class name="seTESTNG.S16_TestNG2_Groups"/>
+                <!--<methods><include name="signUp"/>
+                    <include name="signIn"/>
+                    <include name="addToCart"/>
+                    <include name="payment"/>
+                    <include name="signOut"/>
+                </methods>-->
+
+        </classes>
+    </test>
+    <!--<test   name="test2">
+        <classes>
+            <class name="seTESTNG.S15_TestNG1"/>
+            <class name="seTESTNG.S16_TestNG2_Groups"/>
+
+
+        </classes>
+    </test>-->
+
+</suite>

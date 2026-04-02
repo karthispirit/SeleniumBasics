@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="4" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-02T07:21:53 EDT" name="Default Suite" finished-at="2026-04-02T07:22:05 EDT" duration-ms="12068">
+    <groups>
+    </groups>
+    <test started-at="2026-04-02T07:21:53 EDT" name="Selenium Basics" finished-at="2026-04-02T07:22:05 EDT" duration-ms="12068">
+      <class name="seTESTNG.S18_TestNG3_DataProvider">
+        <test-method signature="browserFromExcel([Ljava.lang.String;)[pri:0, instance:seTESTNG.S18_TestNG3_DataProvider@3e58a80e]" started-at="2026-04-02T07:21:54 EDT" name="browserFromExcel" data-provider="loginExcel" finished-at="2026-04-02T07:22:00 EDT" duration-ms="5948" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@549621f3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserFromExcel -->
+        <test-method signature="browserFromExcel([Ljava.lang.String;)[pri:0, instance:seTESTNG.S18_TestNG3_DataProvider@3e58a80e]" started-at="2026-04-02T07:22:00 EDT" name="browserFromExcel" data-provider="loginExcel" finished-at="2026-04-02T07:22:05 EDT" duration-ms="5324" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@6fc3e1a4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserFromExcel -->
+      </class> <!-- seTESTNG.S18_TestNG3_DataProvider -->
+    </test> <!-- Selenium Basics -->
+  </suite> <!-- Default Suite -->
+</testng-results>

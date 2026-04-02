@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite   name="All Test Suite" parallel="tests">
+    <parameter name="email" value="karthispirit"> </parameter>
+    <parameter name="password" value="1234"> </parameter>
+    <test  name="chrome">
+        <parameter name="browser" value="chrome"> </parameter>
+        <classes>
+            <class name="seTESTNG.S17_TestNG3_Parameters"/>
+        </classes>
+    </test>
+    <test  name="firefox">
+        <parameter name="browser" value="firefox"> </parameter>
+        <classes>
+            <class name="seTESTNG.S17_TestNG3_Parameters"/>
+        </classes>
+    </test>
+
+
+
+</suite>
